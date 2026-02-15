@@ -1,0 +1,9 @@
+Flask==3.0.0
+langdetect==1.0.9
+googletrans==4.0.0rc1
+google-cloud-speech==2.21.0
+google-cloud-texttospeech==2.14.1
+hypothesis==6.92.1
+pytest==7.4.3
+streamlit==1.29.0
+requests==2.32.5

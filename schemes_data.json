@@ -1,0 +1,271 @@
+[
+  {
+    "id": "pm-kisan",
+    "name": "PM-KISAN",
+    "description": "Pradhan Mantri Kisan Samman Nidhi - Income support to farmer families",
+    "ministry": "Ministry of Agriculture and Farmers Welfare",
+    "benefits": "Financial benefit of Rs. 6000 per year in three equal installments",
+    "benefit_amount": "₹6000/year",
+    "eligibility": {
+      "income_range": ["0-50000", "50000-100000", "100000-250000"],
+      "states": ["all"],
+      "gender": ["all"],
+      "occupations": ["farmer"],
+      "age_groups": ["18-35", "35-60", "60+"],
+      "categories": ["all"]
+    },
+    "documents": ["Aadhaar Card", "Bank Account Details", "Land Ownership Documents"],
+    "application_steps": [
+      "Visit PM-KISAN portal",
+      "Click on 'Farmers Corner'",
+      "Select 'New Farmer Registration'",
+      "Enter Aadhaar number and mobile number",
+      "Fill in personal and bank details",
+      "Upload land records",
+      "Submit application"
+    ],
+    "official_link": "https://pmkisan.gov.in/",
+    "helpline": "155261"
+  },
+  {
+    "id": "beti-bachao-beti-padhao",
+    "name": "Beti Bachao Beti Padhao",
+    "description": "Scheme to address declining Child Sex Ratio and empower girl children",
+    "ministry": "Ministry of Women and Child Development",
+    "benefits": "Financial incentives for girl child education and welfare",
+    "benefit_amount": "Varies by state",
+    "eligibility": {
+      "income_range": ["0-50000", "50000-100000"],
+      "states": ["all"],
+      "gender": ["female"],
+      "occupations": ["all"],
+      "age_groups": ["0-18"],
+      "categories": ["all"]
+    },
+    "documents": ["Birth Certificate", "Aadhaar Card", "Bank Account Details", "Income Certificate"],
+    "application_steps": [
+      "Visit nearest bank or post office",
+      "Open Sukanya Samriddhi Account",
+      "Submit required documents",
+      "Make initial deposit",
+      "Link with Beti Bachao Beti Padhao scheme"
+    ],
+    "official_link": "https://wcd.nic.in/bbbp-schemes",
+    "helpline": "011-23388612"
+  },
+  {
+    "id": "ayushman-bharat",
+    "name": "Ayushman Bharat - PM-JAY",
+    "description": "Health insurance scheme providing coverage up to Rs. 5 lakhs per family per year",
+    "ministry": "Ministry of Health and Family Welfare",
+    "benefits": "Free health insurance coverage up to Rs. 5 lakhs",
+    "benefit_amount": "₹5,00,000/year",
+    "eligibility": {
+      "income_range": ["0-50000", "50000-100000"],
+      "states": ["all"],
+      "gender": ["all"],
+      "occupations": ["all"],
+      "age_groups": ["all"],
+      "categories": ["all"]
+    },
+    "documents": ["Aadhaar Card", "Ration Card", "Income Certificate"],
+    "application_steps": [
+      "Visit nearest Common Service Centre (CSC)",
+      "Provide Aadhaar and mobile number",
+      "Verify eligibility through SECC database",
+      "Get Ayushman Card printed",
+      "Use card at empanelled hospitals"
+    ],
+    "official_link": "https://pmjay.gov.in/",
+    "helpline": "14555"
+  },
+  {
+    "id": "national-scholarship-portal",
+    "name": "National Scholarship Portal",
+    "description": "Centralized platform for various scholarship schemes for students",
+    "ministry": "Ministry of Education",
+    "benefits": "Financial assistance for education ranging from Rs. 10,000 to Rs. 50,000",
+    "benefit_amount": "₹10,000-₹50,000/year",
+    "eligibility": {
+      "income_range": ["0-50000", "50000-100000", "100000-250000"],
+      "states": ["all"],
+      "gender": ["all"],
+      "occupations": ["student"],
+      "age_groups": ["0-18", "18-35"],
+      "categories": ["all"]
+    },
+    "documents": ["Aadhaar Card", "Income Certificate", "Caste Certificate (if applicable)", "Bank Account Details", "Previous Year Marksheet"],
+    "application_steps": [
+      "Visit NSP portal",
+      "Register with basic details",
+      "Login and select appropriate scholarship",
+      "Fill application form",
+      "Upload required documents",
+      "Submit and note application ID"
+    ],
+    "official_link": "https://scholarships.gov.in/",
+    "helpline": "0120-6619540"
+  },
+  {
+    "id": "pradhan-mantri-awas-yojana",
+    "name": "Pradhan Mantri Awas Yojana (Urban)",
+    "description": "Housing for All scheme providing affordable housing to urban poor",
+    "ministry": "Ministry of Housing and Urban Affairs",
+    "benefits": "Subsidy on home loans and direct financial assistance",
+    "benefit_amount": "₹1,00,000-₹2,50,000",
+    "eligibility": {
+      "income_range": ["0-50000", "50000-100000", "100000-250000"],
+      "states": ["all"],
+      "gender": ["all"],
+      "occupations": ["all"],
+      "age_groups": ["18-35", "35-60", "60+"],
+      "categories": ["all"]
+    },
+    "documents": ["Aadhaar Card", "Income Certificate", "Bank Account Details", "Property Documents", "Caste Certificate (if applicable)"],
+    "application_steps": [
+      "Visit PMAY portal",
+      "Select appropriate component (CLSS/AHP/BLC/ISSR)",
+      "Fill online application",
+      "Upload documents",
+      "Submit to ULB for verification",
+      "Track application status online"
+    ],
+    "official_link": "https://pmaymis.gov.in/",
+    "helpline": "011-23060484"
+  },
+  {
+    "id": "mudra-yojana",
+    "name": "Pradhan Mantri MUDRA Yojana",
+    "description": "Micro-financing scheme for small businesses and entrepreneurs",
+    "ministry": "Ministry of Finance",
+    "benefits": "Loans up to Rs. 10 lakhs for business development",
+    "benefit_amount": "₹50,000-₹10,00,000",
+    "eligibility": {
+      "income_range": ["0-50000", "50000-100000", "100000-250000"],
+      "states": ["all"],
+      "gender": ["all"],
+      "occupations": ["self-employed", "entrepreneur", "small business owner"],
+      "age_groups": ["18-35", "35-60"],
+      "categories": ["all"]
+    },
+    "documents": ["Aadhaar Card", "PAN Card", "Business Plan", "Bank Statements", "Address Proof"],
+    "application_steps": [
+      "Prepare business plan",
+      "Visit nearest bank or NBFC",
+      "Fill MUDRA loan application",
+      "Submit documents",
+      "Attend bank interview if required",
+      "Receive loan sanction"
+    ],
+    "official_link": "https://www.mudra.org.in/",
+    "helpline": "1800-180-1111"
+  },
+  {
+    "id": "national-pension-scheme",
+    "name": "National Pension Scheme (NPS)",
+    "description": "Voluntary retirement savings scheme for all citizens",
+    "ministry": "Ministry of Finance",
+    "benefits": "Tax benefits and pension after retirement",
+    "benefit_amount": "Based on contributions",
+    "eligibility": {
+      "income_range": ["all"],
+      "states": ["all"],
+      "gender": ["all"],
+      "occupations": ["all"],
+      "age_groups": ["18-35", "35-60"],
+      "categories": ["all"]
+    },
+    "documents": ["Aadhaar Card", "PAN Card", "Bank Account Details", "Address Proof"],
+    "application_steps": [
+      "Visit eNPS portal or nearest POP-SP",
+      "Fill subscriber registration form",
+      "Submit KYC documents",
+      "Make initial contribution",
+      "Receive PRAN (Permanent Retirement Account Number)",
+      "Start regular contributions"
+    ],
+    "official_link": "https://www.npscra.nsdl.co.in/",
+    "helpline": "1800-110-069"
+  },
+  {
+    "id": "atal-pension-yojana",
+    "name": "Atal Pension Yojana",
+    "description": "Pension scheme for unorganized sector workers",
+    "ministry": "Ministry of Finance",
+    "benefits": "Guaranteed pension of Rs. 1,000 to Rs. 5,000 per month after 60 years",
+    "benefit_amount": "₹1,000-₹5,000/month",
+    "eligibility": {
+      "income_range": ["0-50000", "50000-100000"],
+      "states": ["all"],
+      "gender": ["all"],
+      "occupations": ["all"],
+      "age_groups": ["18-35", "35-60"],
+      "categories": ["all"]
+    },
+    "documents": ["Aadhaar Card", "Bank Account Details", "Mobile Number"],
+    "application_steps": [
+      "Visit your bank branch",
+      "Fill APY registration form",
+      "Provide Aadhaar and bank details",
+      "Choose pension amount",
+      "Authorize auto-debit for contributions",
+      "Receive acknowledgment"
+    ],
+    "official_link": "https://www.npscra.nsdl.co.in/atal-pension-yojana.php",
+    "helpline": "1800-110-069"
+  },
+  {
+    "id": "stand-up-india",
+    "name": "Stand-Up India Scheme",
+    "description": "Facilitating bank loans for SC/ST and women entrepreneurs",
+    "ministry": "Ministry of Finance",
+    "benefits": "Loans between Rs. 10 lakhs to Rs. 1 crore for greenfield enterprises",
+    "benefit_amount": "₹10,00,000-₹1,00,00,000",
+    "eligibility": {
+      "income_range": ["all"],
+      "states": ["all"],
+      "gender": ["female", "all"],
+      "occupations": ["entrepreneur", "self-employed"],
+      "age_groups": ["18-35", "35-60"],
+      "categories": ["sc", "st", "general"]
+    },
+    "documents": ["Aadhaar Card", "PAN Card", "Business Plan", "Caste Certificate (for SC/ST)", "Bank Statements"],
+    "application_steps": [
+      "Visit Stand-Up India portal",
+      "Register and create profile",
+      "Prepare detailed business plan",
+      "Apply online",
+      "Visit nearest bank branch",
+      "Submit documents and attend interview"
+    ],
+    "official_link": "https://www.standupmitra.in/",
+    "helpline": "1800-180-1111"
+  },
+  {
+    "id": "sukanya-samriddhi-yojana",
+    "name": "Sukanya Samriddhi Yojana",
+    "description": "Small deposit scheme for girl child with attractive interest rates",
+    "ministry": "Ministry of Finance",
+    "benefits": "High interest rate (currently 8.2%) and tax benefits",
+    "benefit_amount": "Interest-based returns",
+    "eligibility": {
+      "income_range": ["all"],
+      "states": ["all"],
+      "gender": ["female"],
+      "occupations": ["all"],
+      "age_groups": ["0-18"],
+      "categories": ["all"]
+    },
+    "documents": ["Birth Certificate of girl child", "Parent's Aadhaar Card", "Address Proof", "Passport-size photographs"],
+    "application_steps": [
+      "Visit nearest post office or authorized bank",
+      "Fill account opening form",
+      "Submit girl child's birth certificate",
+      "Provide parent/guardian KYC documents",
+      "Make initial deposit (minimum Rs. 250)",
+      "Receive passbook"
+    ],
+    "official_link": "https://www.indiapost.gov.in/",
+    "helpline": "1800-11-0001"
+  }
+]
